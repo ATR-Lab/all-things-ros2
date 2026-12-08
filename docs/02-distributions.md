@@ -15,15 +15,15 @@ A ROS 2 **distribution** (distro) is a dated, versioned set of packages that sta
 
 ## All distributions at a glance
 
-Status is as of **Sept. 30, 2026**. "Tier 1" means the ROS 2 project builds, tests and ships binary packages for that platform ([platform support tiers](https://docs.ros.org/en/jazzy/The-ROS2-Project/Platform-Support-Tiers.html)).
+Status is as of **Dec. 8, 2026**. "Tier 1" means the ROS 2 project builds, tests and ships binary packages for that platform ([platform support tiers](https://docs.ros.org/en/jazzy/The-ROS2-Project/Platform-Support-Tiers.html)).
 
 | Distribution | Released | End of life | LTS | Tier 1 platforms | Status today |
 |---|---|---|---|---|---|
 | **Lyrical Luth** (`lyrical`) | May 22, 2026 | May 2031 | Yes | Ubuntu 26.04 (amd64, arm64; deb packages); Windows 11 (amd64; binary archive) | Supported; newest LTS |
-| **Kilted Kaiju** (`kilted`) | May 23, 2025 | December 2026 (REP 2000 plans November 2026) | No | Ubuntu 24.04 (amd64, arm64); Windows 10 (amd64) | Supported for about three more months; do not start new work |
+| **Kilted Kaiju** (`kilted`) | May 23, 2025 | December 2026 (REP 2000 plans November 2026) | No | Ubuntu 24.04 (amd64, arm64); Windows 10 (amd64) | Supported until the end of December 2026; do not start new work |
 | **Jazzy Jalisco** (`jazzy`) | May 23, 2024 | May 2029 | Yes | Ubuntu 24.04 (amd64, arm64); Windows 10 (amd64) | Supported; widest package coverage |
 | **Iron Irwini** (`iron`) | May 23, 2023 | Dec. 4, 2024 | No | Ubuntu 22.04 (amd64, arm64); Windows 10 (amd64) | End of life |
-| **Humble Hawksbill** (`humble`) | May 23, 2022 | May 2027 | Yes | Ubuntu 22.04 (amd64, arm64); Windows 10 (amd64) | Supported for about eight more months |
+| **Humble Hawksbill** (`humble`) | May 23, 2022 | May 2027 | Yes | Ubuntu 22.04 (amd64, arm64); Windows 10 (amd64) | Supported for about five more months |
 | **Galactic Geochelone** (`galactic`) | May 23, 2021 | Dec. 9, 2022 | No | Ubuntu 20.04 (amd64, arm64); Windows 10 (amd64) | End of life |
 | **Foxy Fitzroy** (`foxy`) | June 5, 2020 | June 20, 2023 | Yes (three-year window) | Ubuntu 20.04 (amd64, arm64); macOS Mojave 10.14 and Windows 10 (amd64; binary archives) | End of life |
 | **Rolling Ridley** (`rolling`) | June 2020, continuous | None | Not applicable | Ubuntu 26.04 today; moves as new platforms are chosen | Development distribution; can break in place |
@@ -138,4 +138,4 @@ Known changes that catch lab code:
 - [Lab robots and their distros](08-lab-robots.md)
 - Official: [ROS 2 distributions](https://docs.ros.org/en/lyrical/Releases.html), [REP 2000](https://reps.openrobotics.org/rep-2000/), [end-of-life distributions](https://docs.ros.org/en/lyrical/Releases/End-of-Life.html)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/02-distributions.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/02-distributions.md)</sub>

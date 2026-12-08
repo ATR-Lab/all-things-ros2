@@ -98,7 +98,7 @@ sudo apt install ros-kilted-desktop       # or: ros-kilted-ros-base
 ```
 
 > [!CAUTION]
-> Kilted reaches end of life in December 2026 (REP 2000 says November 2026). Install it only to keep existing Kilted work running; use Jazzy for anything new on Ubuntu 24.04.
+> Kilted reached end of life in November 2026 and gets no further fixes. Install it only to keep existing Kilted work running; use Jazzy for anything new on Ubuntu 24.04.
 
 ### Humble (Ubuntu 22.04)
 
@@ -204,7 +204,7 @@ A Jetson's JetPack version fixes its Ubuntu version, and that fixes which ROS 2 
 
 | JetPack | Ubuntu base | Modules (from NVIDIA's [JetPack archive](https://developer.nvidia.com/embedded/jetpack-archive)) | Native ROS 2 (Tier 1) |
 |---|---|---|---|
-| 7.x | 24.04 ([JetPack](https://developer.nvidia.com/embedded/jetpack)) | AGX Thor, T5000, T4000; Orin family from 7.2 | **Jazzy** (Kilted until it ends) |
+| 7.x | 24.04 ([JetPack](https://developer.nvidia.com/embedded/jetpack)) | AGX Thor, T5000, T4000; Orin family from 7.2 | **Jazzy** |
 | 6.x | 22.04 ([JetPack 6.2](https://developer.nvidia.com/embedded/jetpack-sdk-62)) | AGX Orin, Orin NX, Orin Nano | **Humble** |
 | 5.1.x | 20.04 ([JetPack 5.1.4](https://developer.nvidia.com/embedded/jetpack-sdk-514)) | Orin and Xavier | Only end-of-life Foxy or Galactic; use a container or a source build for anything newer |
 | 4.6.x | 18.04 ([Jetson Linux 32.7.6](https://developer.nvidia.com/embedded/linux-tegra-r3276)) | Original Jetson Nano, TX1, TX2, Xavier | None natively; use a container or a source build |
@@ -252,4 +252,4 @@ Also delete the `source /opt/ros/<distro>/setup.bash` line from `~/.bashrc`. You
 - Lab: [Docker in the lab tech stack](https://github.com/ATR-Lab/getting-started-atr-lab/blob/master/tech-stack/docker.md) and [the full tech stack](https://github.com/ATR-Lab/getting-started-atr-lab/blob/master/tech-stack/README.md)
 - Official: [installation troubleshooting](https://docs.ros.org/en/lyrical/Get-Started/Installation/Installation-Troubleshooting.html)
 
-<sub>Last reviewed: Nov. 5, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/03-install-native.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/03-install-native.md)</sub>
