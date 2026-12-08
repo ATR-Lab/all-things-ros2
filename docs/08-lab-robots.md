@@ -123,7 +123,7 @@ A low-cost six-motor arm (a leader arm you move by hand and a follower arm that 
 NVIDIA's robotics computer module. It is not a robot but a computer you put on one.
 
 - **JetPack 7** supports Thor and is "built on Linux Kernel 6.8 and Ubuntu 24.04 LTS" ([JetPack](https://developer.nvidia.com/embedded/jetpack)). So ROS 2 **Jazzy** installs natively with the [normal Ubuntu steps](03-install-native.md#step-2-install-your-distribution) (arm64 is Tier 1).
-- **Isaac ROS** (NVIDIA's GPU-accelerated ROS 2 packages): 4.0.0 (Oct. 24, 2025) added Jetson AGX Thor and JetPack 7.0 support, and the 4.x releases target Jazzy. Isaac ROS 5.0.0 (Sept. 21, 2026) "migrated to ROS 2 Lyrical Luth" and adds NVIDIA's own apt buildfarm with Lyrical packages for Ubuntu 24.04 ([Isaac ROS release notes](https://nvidia-isaac-ros.github.io/releases/index.html)). Upstream, Lyrical is only Tier 3 on Ubuntu 24.04.
+- **Isaac ROS** (NVIDIA's GPU-accelerated ROS 2 packages): 4.0.0 (Oct. 24, 2025) added Jetson AGX Thor and JetPack 7.0 support, and the 4.x releases target Jazzy. Isaac ROS 5.0.0 (Sept. 18, 2026) "migrated to ROS 2 Lyrical Luth" and adds NVIDIA's own apt buildfarm with Lyrical packages for Ubuntu 24.04; Isaac ROS 5.1.0 (Nov. 16, 2026) adds support for JetPack 7.2.1 ([Isaac ROS release notes](https://nvidia-isaac-ros.github.io/releases/index.html)). Upstream, Lyrical is only Tier 3 on Ubuntu 24.04.
 
 **Distro:** Jazzy. Move to Isaac ROS 5.0 and Lyrical only if you need something in that release, and then use NVIDIA's packages for everything, not a mix. See [Jetson notes](03-install-native.md#nvidia-jetson) for other JetPack versions.
 
@@ -162,4 +162,4 @@ A mecanum-wheel (omnidirectional) educational robot car with a lidar, depth came
 - [Debugging](07-debugging.md): networking to a robot
 - Lab: [getting-started-atr-lab hardware pages](https://github.com/ATR-Lab/getting-started-atr-lab), [dev-guidelines: ROS 2 packages](https://github.com/ATR-Lab/dev-guidelines/blob/master/docs/ros2-packages.md)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/08-lab-robots.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/08-lab-robots.md)</sub>
