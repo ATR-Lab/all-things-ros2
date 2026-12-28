@@ -250,7 +250,7 @@ Both come with the `desktop` install. Beginner tutorials built on them: [ROS 2 C
 
 ## Availability gaps on Lyrical
 
-Lyrical is four months old. On Sept. 30, 2026 these packages had a Lyrical entry in rosdistro but **no Lyrical binary** in the main apt repository for Ubuntu 26.04 (amd64): `usb_cam`, `rplidar_ros`, the `velodyne` metapackage (its driver and message packages exist), `ouster_ros` and `plotjuggler_ros`. The micro-ROS agent Docker image has no Lyrical tag (`micro_ros_setup` has a `lyrical` branch), and Isaac Sim's docs did not list Lyrical. If your project needs any of these, use Jazzy or build the package from source in your workspace. Re-check before deciding: `apt-cache policy ros-lyrical-<package>`.
+Lyrical was released on May 22, 2026. On Sept. 30, 2026 these packages had a Lyrical entry in rosdistro but **no Lyrical binary** in the main apt repository for Ubuntu 26.04 (amd64): `usb_cam`, `rplidar_ros`, the `velodyne` metapackage (its driver and message packages exist), `ouster_ros` and `plotjuggler_ros`. The micro-ROS agent Docker image has no Lyrical tag (`micro_ros_setup` has a `lyrical` branch), and Isaac Sim's docs did not list Lyrical. If your project needs any of these, use Jazzy or build the package from source in your workspace. Re-check before deciding: `apt-cache policy ros-lyrical-<package>`.
 
 ## Related
 
@@ -260,4 +260,4 @@ Lyrical is four months old. On Sept. 30, 2026 these packages had a Lyrical entry
 - [External resources](09-resources.md)
 - Search every released package: [ROS Index](https://index.ros.org/)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/06-packages-and-nodes.md)</sub>
+<sub>Last reviewed: Dec. 28, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/06-packages-and-nodes.md)</sub>

@@ -79,9 +79,9 @@
 | Every package you need is released for Lyrical and you want support to 2031 | Lyrical (Ubuntu 26.04) |
 | A robot SDK or driver targets it (today: the Unitree Go2 community SDK and the Booster K1 SDK) | That SDK's distro, today Humble (Ubuntu 22.04). Humble ends in May 2027; the lab plans to fork these SDKs for Lyrical ([lab robots](docs/08-lab-robots.md#moving-off-humble)) |
 | Old Foxy, Galactic or Iron code | Run it in that distro's Docker image only |
-| Kilted | Not for new work; ends in December 2026 at the latest |
+| Kilted | End of life on Nov. 30, 2026; do not use for new work. Move to Jazzy or Lyrical |
 
-Dates, platforms and the reasoning are in [distributions](docs/02-distributions.md). Status as of Sept. 30, 2026.
+Dates, platforms and the reasoning are in [distributions](docs/02-distributions.md). Status as of Dec. 28, 2026.
 
 ## Quick start: five minutes to a talking robot graph
 
