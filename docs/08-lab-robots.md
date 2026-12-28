@@ -104,7 +104,7 @@ A low-cost six-motor arm (a leader arm you move by hand and a follower arm that 
 
 **It is not ROS-native.**
 
-- [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0) is a Python and PyTorch library; the [PyPI package](https://pypi.org/project/lerobot/) (0.7.0) requires Python 3.12 or newer.
+- [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0) is a Python and PyTorch library; the [PyPI package](https://pypi.org/project/lerobot/) (0.7.1, Dec. 10, 2026) requires Python 3.12 or newer.
 - The [SO-101 guide](https://huggingface.co/docs/lerobot/so101) sets it up with `pip install -e ".[feetech]"` and the `lerobot-find-port`, `lerobot-setup-motors` and `lerobot-calibrate` commands. The follower uses six Feetech STS3215 servos on a USB serial bus. The guide does not use ROS.
 - [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0) holds the hardware files and a URDF and MuJoCo model in `Simulation/SO101`, which you can load in RViz or a simulator.
 
@@ -162,4 +162,4 @@ A mecanum-wheel (omnidirectional) educational robot car with a lidar, depth came
 - [Debugging](07-debugging.md): networking to a robot
 - Lab: [getting-started-atr-lab hardware pages](https://github.com/ATR-Lab/getting-started-atr-lab), [dev-guidelines: ROS 2 packages](https://github.com/ATR-Lab/dev-guidelines/blob/master/docs/ros2-packages.md)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/08-lab-robots.md)</sub>
+<sub>Last reviewed: Dec. 28, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/all-things-ros2/edit/main/docs/08-lab-robots.md)</sub>
